@@ -10,7 +10,7 @@ export default function Photo({ name, alt, className = '', imgClass = '', eager 
     <div className={`relative overflow-hidden bg-gradient-to-br from-[#2f4a34] via-[#5f6f3c] to-[#c89a52] ${className}`}>
       {missing
         ? <span className="absolute bottom-3 left-3 rounded-md bg-black/45 px-2 py-1 font-mono text-[10px] text-cream/85">{name}.webp</span>
-        : <img src={`/photos/${name}.webp`} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" onError={() => setMissing(true)}
+        : <img src={`${import.meta.env.BASE_URL}photos/${name}.webp`} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" onError={() => setMissing(true)}
             className={`absolute inset-0 h-full w-full object-cover ${imgClass}`} />}
     </div>
   )
