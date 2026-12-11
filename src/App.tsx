@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState } from 'react'
-import GlyphMeadow from './components/originkit/ui/glyph-meadow'
+import LifelikeMeadow from './components/originkit/ui/lifelike-meadow'
 import ChickenLayer from './components/ChickenLayer'
 import RangeFlight from './components/RangeFlight'
 import Photo from './components/Photo'
@@ -46,12 +46,22 @@ function Hero() {
   return (
     <section id="top" className="relative h-[100svh] min-h-[560px] w-full overflow-hidden bg-black">
       <div ref={stage} className="absolute inset-0" onClick={() => setHint(false)}>
-        <GlyphMeadow />
+        <LifelikeMeadow
+          look={{ glow: 4, rays: 4, focus: 5, grain: 3, vignette: 3 }}
+          meadow={{ grass: 7, trees: 6, flowers: 6, butterflies: 5 }}
+          palette={{ sky: 'day', grass: 'spring', flowers: 'blush' }}
+          pointer={{ brush: 5, swarm: true, spring: 5 }}
+          advanced={{ fov: 38, haze: 1, seed: 27, focusAt: 5, quality: 'auto', shadows: true, sunTurn: 0, exposure: 1, sunHeight: 0, pixelRatio: 1.5, saturation: 1.05 }}
+          placement={{ x: 0, y: 0, tilt: 0, angle: 0 }}
+          style={{ aspectRatio: 'auto' }}
+        />
         <ChickenLayer host={stage} onCollect={() => setEggs(n => n + 1)} />
       </div>
+      {/* Bright sky: darken the top so the cream headline stays readable. */}
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-[70%] bg-gradient-to-b from-black/55 via-black/25 to-transparent" />
 
       {/* Overlay never blocks the meadow; only its controls take pointer events. */}
-      <div className="pointer-events-none absolute inset-x-0 top-0 flex flex-col items-center px-6 pt-28 text-center sm:pt-32">
+      <div className="pointer-events-none absolute inset-x-0 top-0 flex flex-col items-center px-6 pt-28 text-center [text-shadow:0_2px_12px_rgba(0,0,0,.6)] sm:pt-32">
         <p className={`${eyebrow} text-gold/80`}>Free-range hens · Paeroa, New Zealand</p>
         <h1 className="mt-5 max-w-4xl font-serif text-5xl leading-[1.02] font-light text-cream sm:text-7xl">
           Eggs from hens <em className="text-yolk">who roam all day.</em>

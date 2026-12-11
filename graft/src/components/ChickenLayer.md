@@ -1,0 +1,24 @@
+# src/components/ChickenLayer.tsx
+
+- State · type · L13-L13 — type State = 'pop' | 'walk' | 'peck' | 'idle' | 'lay'
+- Hen · type · L14-L18 — type Hen = { x: number; y: number; tx: number; ty: number; dir: 1 | -1 state: State; t: number; dur: number; step: number body: string; wing: string; speed: number; bok: number }
+- Egg · type · L19-L19 — type Egg = { x: number; y: number; born: number; taken: number }
+- rand · function · L29-L29 — rand = (a: number, b: number)
+- ChickenLayer · function · L31-L264 — function ChickenLayer({ host, onCollect, onLay }: { host: React.RefObject<HTMLElement | null> onCollect: () => void onLay?: () => void })
+- groundY · function · L48-L48 — groundY = (k: number)
+- depth · function · L49-L49 — depth = (y: number)
+- size · function · L50-L50 — size = (y: number)
+- pickTarget · function · L51-L55 — pickTarget = (h: Hen)
+- spawn · function · L59-L69 — spawn = ()
+- resize · function · L71-L85 — resize = ()
+- next · function · L88-L95 — next = (h: Hen)
+- layEgg · function · L96-L101 — layEgg = (h: Hen, now: number)
+- update · function · L102-L120 — update = (dt: number, now: number)
+- henShape · function · L123-L162 — henShape = (h: Hen, now: number)
+- draw · function · L164-L218 — draw = (now: number)
+- local · function · L221-L221 — local = (e: PointerEvent | MouseEvent)
+- eggAt · function · L222-L222 — eggAt = (x: number, y: number)
+- henAt · function · L223-L224 — henAt = (x: number, y: number)
+- onClick · function · L225-L235 — onClick = (e: MouseEvent)
+- onMove · function · L236-L239 — onMove = (e: PointerEvent)
+- loop · function · L250-L254 — loop = (ms: number)

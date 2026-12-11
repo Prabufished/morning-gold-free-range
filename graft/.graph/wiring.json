@@ -1,0 +1,2862 @@
+{
+  "meta": {
+    "version": 1,
+    "nodeCount": 101,
+    "edgeCount": 236,
+    "languages": [
+      "tsx",
+      "typescript"
+    ],
+    "scopes": [
+      {
+        "prefix": "",
+        "label": "",
+        "markers": [
+          "package.json"
+        ]
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "src/App.tsx",
+      "name": "App.tsx",
+      "kind": "file",
+      "path": "src/App.tsx",
+      "span": "L1-L395",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9e3ea54007b0bfd33b20ed74aad281e7dc7d6009d70ff0c0a547bdd3371ff704",
+      "chars": 24814,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.tsx#App",
+      "name": "App",
+      "kind": "function",
+      "path": "src/App.tsx",
+      "span": "L299-L394",
+      "signature": "function App()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "6c434677edd4aa5f75a66fde107f44a7e61bb5f8b97173f5edcf68ee6b055049",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.tsx#Hero",
+      "name": "Hero",
+      "kind": "function",
+      "path": "src/App.tsx",
+      "span": "L38-L78",
+      "signature": "function Hero()",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "83275f5cc310db1ad02cc0a91891173be7f4f3b1843969c68e2260f3b3bc5536",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.tsx#Hills",
+      "name": "Hills",
+      "kind": "function",
+      "path": "src/App.tsx",
+      "span": "L271-L296",
+      "signature": "function Hills()",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "90f4bb4448cffc7f59b24290789f2a93ad3cd7eaa3b3172e9f21e9a158bffa5b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.tsx#Hills.on",
+      "name": "on",
+      "kind": "function",
+      "path": "src/App.tsx",
+      "span": "L276-L280",
+      "signature": "on = ()",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "b275540810e0afdec57900b07ebfe5e0f1b9f582bef031ca0d0a22f81507b8eb",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.tsx#nextDays",
+      "name": "nextDays",
+      "kind": "function",
+      "path": "src/App.tsx",
+      "span": "L81-L88",
+      "signature": "function nextDays()",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "d7b545e425b394fc9bdc539cbe61346c84158d718e017fc3925f7a6c5d8af058",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.tsx#Order",
+      "name": "Order",
+      "kind": "function",
+      "path": "src/App.tsx",
+      "span": "L90-L208",
+      "signature": "function Order()",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "fa51961dc2cfc9256610f5066e821edb17738b0b5a323e1dbf1de73c75cea7db",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.tsx#Order.seg",
+      "name": "seg",
+      "kind": "function",
+      "path": "src/App.tsx",
+      "span": "L114-L114",
+      "signature": "seg = (on: boolean)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "0c94066f39d82f840861b588a75f0b37072c99f604ceaffb6eb802158db22568",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.tsx#Order.send",
+      "name": "send",
+      "kind": "function",
+      "path": "src/App.tsx",
+      "span": "L105-L112",
+      "signature": "send = (e: React.FormEvent)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "c2b120af8e49b9d430f095439c2fe210060151097a73cde6e181c193d63743d6",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.tsx#Visit",
+      "name": "Visit",
+      "kind": "function",
+      "path": "src/App.tsx",
+      "span": "L211-L268",
+      "signature": "function Visit()",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "6c328583bc142030ae48f01728bef27422e7b8b2232d5314363e4a1c271a3535",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.tsx#Visit.send",
+      "name": "send",
+      "kind": "function",
+      "path": "src/App.tsx",
+      "span": "L219-L226",
+      "signature": "send = (e: React.FormEvent)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "2ded08ff001d3ec9b11f2473d0e7ba6da3c029795c84b56e8640a1d11d2d48bc",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.tsx#waLink",
+      "name": "waLink",
+      "kind": "function",
+      "path": "src/App.tsx",
+      "span": "L15-L15",
+      "signature": "waLink = (msg: string)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "72a4654da652e4889ef3816350986c7c6d005bd3991d416e2898f2d5af62473f",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx",
+      "name": "ChickenLayer.tsx",
+      "kind": "file",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L1-L265",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "c3f4bd024dd4f78bebfae4a2f62bc02eb54dcfb47fc7f22bf00c70cab3d40330",
+      "chars": 11932,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "name": "ChickenLayer",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L31-L264",
+      "signature": "function ChickenLayer({ host, onCollect, onLay }: { host: React.RefObject<HTMLElement | null> onCollect: () => void onLay?: () => void })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "8436543bd2a00c75cf7a8de1a72d4b9b83a9cbf214b46717a204ea509d741b4b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.depth",
+      "name": "depth",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L49-L49",
+      "signature": "depth = (y: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "0a7ceb3839fac9cafa259a87c7238d7c75d2a996e05c45037ddc9bca4946cf1a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.draw",
+      "name": "draw",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L164-L218",
+      "signature": "draw = (now: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "d747a2dfd0c007ac4be90113b31ec89b06e9473bdd1a62ee07d5b472bce880e4",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.eggAt",
+      "name": "eggAt",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L222-L222",
+      "signature": "eggAt = (x: number, y: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "13ee2785f416de9cdf78069ea9599140d3e5172bef46ef35112646c060538120",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.groundY",
+      "name": "groundY",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L48-L48",
+      "signature": "groundY = (k: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "eea57aa3e094cd019465e029f8e5624eb4ce4493156acb58bf927908e0c8c5cb",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.henAt",
+      "name": "henAt",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L223-L224",
+      "signature": "henAt = (x: number, y: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "5d968e5049acac51e7fe4deb98224997a8828374a88b81331a282fe1040a5904",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.henShape",
+      "name": "henShape",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L123-L162",
+      "signature": "henShape = (h: Hen, now: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "3361fbcf5294d8f6f9ee0c409e57821e642f336e6fdc7b13c3165d61b586a314",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.layEgg",
+      "name": "layEgg",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L96-L101",
+      "signature": "layEgg = (h: Hen, now: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "a42c3db5072a1b12550005a79d7484f2bb6fcadb00d2cd97c03558106600b473",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.local",
+      "name": "local",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L221-L221",
+      "signature": "local = (e: PointerEvent | MouseEvent)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "f74131b5c7743c10d0ee35aba15c32ca7c1f76e018d1cb632929b1a0fec6382f",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.loop",
+      "name": "loop",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L250-L254",
+      "signature": "loop = (ms: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "a7bf00db27934c2e967dc73adf06379e2598aeb841672734c85dc1d72d4a491d",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.next",
+      "name": "next",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L88-L95",
+      "signature": "next = (h: Hen)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "252dcb72bde9e2a4fcda3a2f737c9b9d8cb71f4f80a5aa0095d36ca7e9826c57",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.onClick",
+      "name": "onClick",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L225-L235",
+      "signature": "onClick = (e: MouseEvent)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "29e8a1e42972e5525fb419f4c7c56eda23133c8c46200eb8fbf2f6345635b4f6",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.onMove",
+      "name": "onMove",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L236-L239",
+      "signature": "onMove = (e: PointerEvent)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ae7080c7ddb64e661e8588b8f260dc5730994c19c5948c52936cad880cc11d9c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.pickTarget",
+      "name": "pickTarget",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L51-L55",
+      "signature": "pickTarget = (h: Hen)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "750a457d851d5b9b0226e159ef5943cb4a0e71638bbf3fa1bfb8cb773423a835",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.resize",
+      "name": "resize",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L71-L85",
+      "signature": "resize = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "b402698551c4d65b3e57990cc88e272c0efa6c52c645e122354128b3ef75c529",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.size",
+      "name": "size",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L50-L50",
+      "signature": "size = (y: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "23c57a00c43f6ff8f826bafb7411c3c2eac56bd8f8d56d9cf1d91b5972bcb132",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.spawn",
+      "name": "spawn",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L59-L69",
+      "signature": "spawn = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "aee96f3fb7c854cb7ce4005bae8f57c4cf8d94926d785b29835d9aff966eb623",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#ChickenLayer.update",
+      "name": "update",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L102-L120",
+      "signature": "update = (dt: number, now: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "cd231d8f65292201f83d76d80ee99022e23b94b858dc72583ceecc633f6a8c47",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#Egg",
+      "name": "Egg",
+      "kind": "type",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L19-L19",
+      "signature": "type Egg = { x: number; y: number; born: number; taken: number }",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "061f07dda9f67459f4669f99b08aaf23b9d8930f2f6b54f272c5a78a84666c95",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#Hen",
+      "name": "Hen",
+      "kind": "type",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L14-L18",
+      "signature": "type Hen = { x: number; y: number; tx: number; ty: number; dir: 1 | -1 state: State; t: number; dur: number; step: number body: string; wing: string; speed: number; bok: number }",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "5e0d35df01342172b833f0e40fb5a402e3d31ada07bbfcda28317ea774a70005",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#rand",
+      "name": "rand",
+      "kind": "function",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L29-L29",
+      "signature": "rand = (a: number, b: number)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "c2e5d1c450877337174885c52d3fc63b199ef94814e81c7580551ec2baf2269e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ChickenLayer.tsx#State",
+      "name": "State",
+      "kind": "type",
+      "path": "src/components/ChickenLayer.tsx",
+      "span": "L13-L13",
+      "signature": "type State = 'pop' | 'walk' | 'peck' | 'idle' | 'lay'",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "a8ee0ea68624d83283d48311bfbf1713f707fdda210edff5593aad331682db9a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx",
+      "name": "glyph-meadow.tsx",
+      "kind": "file",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1-L1968",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "c920421ad10a1130910cd90ee6ff21648bfde144d612bcd61746290b18202eee",
+      "chars": 77590,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#AdvancedOptions",
+      "name": "AdvancedOptions",
+      "kind": "interface",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L108-L116",
+      "signature": "interface AdvancedOptions",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "5eb13ef243154efe85cc5c13dd7ecfad08a1318909e44acccd67c35529f308d4",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#clamp",
+      "name": "clamp",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L163-L163",
+      "signature": "clamp = (v: number, a: number, b: number)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "28f225ee476118e9fc3dbba0bd49f32f43582715d735767df8959f56b3c79b59",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#ColorsOptions",
+      "name": "ColorsOptions",
+      "kind": "interface",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L61-L67",
+      "signature": "interface ColorsOptions",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "548e2d6ec8c77b49ca46bda8bf563423b46808209bcc92f3942614af64a60005",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas",
+      "name": "drawAtlas",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L202-L337",
+      "signature": "function drawAtlas(cv: HTMLCanvasElement, cw: number, ch: number)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "e9349b08e69bc4308313f4ebef5e4bf610b381b730165452a33c208c86f94d4e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.dot",
+      "name": "dot",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L231-L235",
+      "signature": "dot = (x: number, y: number, r: number)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "f1f6a2c3ac5a93d9594adde6822f6e586be95f28c350e8d8e21bd548dd528d9e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.line",
+      "name": "line",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L220-L225",
+      "signature": "line = (x0: number, y0: number, x1: number, y1: number)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "79b8882a43ea23694e3cf12f36921f16231890b2bcc62def34a1cd73c7725e5a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.ring",
+      "name": "ring",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L226-L230",
+      "signature": "ring = (x: number, y: number, r: number)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "3ba8a334745c48a85345bd02f10fde437db4d051c3b4c0ad7529a78a896ab7d3",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.X",
+      "name": "X",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L218-L218",
+      "signature": "X = (f: number)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "b9a29e71df0dff7edd0d3080bfc11a7a9e3165c2108c17d7fe66f035875f5a66",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.Y",
+      "name": "Y",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L219-L219",
+      "signature": "Y = (f: number)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "fa4a00b6c32a75e306c69acd4a036d4e3de9bb32b4c451029ab08f080142a686",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#EntranceOptions",
+      "name": "EntranceOptions",
+      "kind": "interface",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L93-L97",
+      "signature": "interface EntranceOptions",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "bca6d6d9dca618c172e1a6df1fc644d611896e7378e3ae3f324fed0d5bf2a91b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#FieldOptions",
+      "name": "FieldOptions",
+      "kind": "interface",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L69-L78",
+      "signature": "interface FieldOptions",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "5022cf3f189bcbf4b9a44609381e5e1b3f0fe8c6726cf94ae944104c5489932d",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "name": "GlyphMeadow",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L894-L1963",
+      "signature": "function GlyphMeadow({ colors, background = \"#000000\", field, glyphSize = 5, scale = 50, look, placement, entrance, interaction, wind = 5, advanced, style, }: GlyphMeadowProps)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ce50b59af849ae1a53143986602d666388bb6ae0b0fdd90b825dfc61a53ad2ed",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.adapt",
+      "name": "adapt",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1519-L1543",
+      "signature": "adapt = (dt: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "91263a758b93a2e1e0056eb6c46320307ecf6e5288bc61660ad1827308e8833d",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.blurPass",
+      "name": "blurPass",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1697-L1705",
+      "signature": "blurPass = (bu: Record<string, WebGLUniformLocation | null>, src: Target, dst: Target, sx: number, sy: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "637864190e6d68b37c5df2b34998c4cd53ef6fe346edceb0c1cf1523dcd7a97b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.buffers",
+      "name": "buffers",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1202-L1265",
+      "signature": "buffers = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "6275ff6abc0aa8eaf3972d5927135d35f25014f07b47c4821bd9df9afa56d60c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.camera",
+      "name": "camera",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1268-L1293",
+      "signature": "camera = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "3724a6807bb41dddf9d192bb7fe5bb7ad486e49d7fb87075f47760f479190550",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.draw",
+      "name": "draw",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1707-L1891",
+      "signature": "draw = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "e320688e32503ce41a9bee9d42d43bb2d5b2b31a20385f9e5a8be4f8e6389a37",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.dropTarget",
+      "name": "dropTarget",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1014-L1018",
+      "signature": "dropTarget = (t: Target | null)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "741cb717899f5293abe1169df0620ff74fc003097eb3140c6ab524ace1006dde",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.entT",
+      "name": "entT",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1558-L1563",
+      "signature": "entT = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "60166b2d1f3eee317b5c64b3dc56a6acbb99c9f2377c586bb54e6c540088d95f",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.frame",
+      "name": "frame",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1476-L1516",
+      "signature": "frame = (now: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "2ca73499d898cec2475995933e8463f84a502442c59472c1599dff19bf3fb717",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.initGL",
+      "name": "initGL",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1020-L1101",
+      "signature": "initGL = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "2cfac91fb5d8475b1cd5f3b9853bcf2e09cfbf0e9b3735b7c655f4abada0f356",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.initGL.mkInst",
+      "name": "mkInst",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1056-L1065",
+      "signature": "mkInst = (vao: WebGLVertexArrayObject, buf: WebGLBuffer)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "2b664c603d3e5ba552b9abff784a405a02378079be3a65552fa113322fcda3c1",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.layout",
+      "name": "layout",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1325-L1371",
+      "signature": "layout = (pitch: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "0173e83c4371eca4aa3be2e64b416de8e43276bfeec64ee67adc606bcba11c3a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.median",
+      "name": "median",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1194-L1199",
+      "signature": "median = (src: Float32Array, scratch: Float32Array, n: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "f78c7229313e0dd4351400c5f92584a4dc92de13550f050198cf3d73a19ed5a1",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onDown",
+      "name": "onDown",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1420-L1428",
+      "signature": "onDown = (e: PointerEvent)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "cd8f0a012d5b7de84be7e7ac69039a88f30779ad388a37caa2b5679a2b3346ec",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onLeave",
+      "name": "onLeave",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1435-L1438",
+      "signature": "onLeave = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "4e14c32c3492cce2aa4042213414eb3da027583952c2237ab29583c94a87df72",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onLost",
+      "name": "onLost",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1894-L1900",
+      "signature": "onLost = (ev: Event)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "45e0b916fe6eca8ce76e901c315dc72dc76631b4c6fa902ee48e78c70b9df18b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onMove",
+      "name": "onMove",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1413-L1419",
+      "signature": "onMove = (e: PointerEvent)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "cc6510779310bada273f5813ffa0bf5e7b84f357b0f1d76de999bc5ab5f59be1",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onMq",
+      "name": "onMq",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1406-L1409",
+      "signature": "onMq = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "d0a43b42fb5c77aebda1fd03354ddb4e2aea78917b23f0a1379c7ff3f37853fc",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onRestored",
+      "name": "onRestored",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1901-L1904",
+      "signature": "onRestored = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "43e0e0d62b5eabe6172aa6c3d007dcddb4cf9fcfcbe241efc3c4dd041cd40172",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onScroll",
+      "name": "onScroll",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1400-L1402",
+      "signature": "onScroll = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "1a0eec892b8ae101eca4f87ecfc018c689d9dd106531b58a8e2c5d4ba9f4ff40",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onUp",
+      "name": "onUp",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1429-L1434",
+      "signature": "onUp = (e: PointerEvent)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "05051a90bc0432360029d714be3fcc4af27ec2274783edfd0e5a873396ce29fd",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onVis",
+      "name": "onVis",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1395-L1398",
+      "signature": "onVis = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9a141c108ced819c1cea9b319602a95aeee49a0eb5b6ff636d3eca9614d4ff1d",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.pointerOnGround",
+      "name": "pointerOnGround",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1301-L1319",
+      "signature": "pointerOnGround = (u: number, v: number, out: { x: number; z: number })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "52b7e56ba8e4ef333f6234cebd0b375833bc617d05788fe7a59c588e77b7bd1c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.program",
+      "name": "program",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L977-L990",
+      "signature": "program = (g: WebGL2RenderingContext, vs: string, fs: string): Prog",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "067f6bade197c37c35e8a23ccff877c7b95da5b9650d490bcbdedf9cfb99968c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.setCommon",
+      "name": "setCommon",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1670-L1695",
+      "signature": "setCommon = (g: WebGL2RenderingContext, u: Record<string, WebGLUniformLocation | null>)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "e8260c725acbf751448342dbaf430432f8086e2ca9fb7a0f7d97e35214d0838c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.shader",
+      "name": "shader",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L970-L976",
+      "signature": "shader = (g: WebGL2RenderingContext, type: number, src: string)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "4a8e7526fced354207777d0bf7afd5cb8a5b5718ce4be48d9a2f0d7267437979",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.step",
+      "name": "step",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1566-L1663",
+      "signature": "step = (dt: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "c385a5571cbb13be9d9431a9fef058c065f230905d4b78066ac43bde1895bdff",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.tapAt",
+      "name": "tapAt",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1445-L1473",
+      "signature": "tapAt = (x: number, y: number)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "b25402e3512854db4ea03efd3ebfa4f08b72543d853c9cec796e3bb65a52b443",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.target",
+      "name": "target",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1004-L1013",
+      "signature": "target = (w: number, h: number, linear: boolean, float: boolean): Target",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "384d9a6e525a08b594a38e902087d6043832b82aeeb3dae66ab5068f62679940",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.tex",
+      "name": "tex",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L991-L1003",
+      "signature": "tex = (w: number, h: number, linear: boolean, float: boolean)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "1b6d1c4ba1969cc44d7ac41fd744bb0f4c4854992d778a4c8ef4694937cf4d8c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.wake",
+      "name": "wake",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L1545-L1555",
+      "signature": "wake = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "be660874c162a4625c07a1c99becdebb353f4425db0d60f8a8ea88d9d89fea20",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadowProps",
+      "name": "GlyphMeadowProps",
+      "kind": "interface",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L118-L131",
+      "signature": "interface GlyphMeadowProps",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "7805bdf647d1bb5043bccb648cd36b714423ee78840a04082c72a2ec3594a10c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#InteractionOptions",
+      "name": "InteractionOptions",
+      "kind": "interface",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L99-L106",
+      "signature": "interface InteractionOptions",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "dde43fdf1dbb0d57c5e9f2c5fa963dcdea495587f84e643f757a3c43d773e480",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#LookOptions",
+      "name": "LookOptions",
+      "kind": "interface",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L80-L84",
+      "signature": "interface LookOptions",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "8e21c25b91a3a43c1c61f6256d3ac3e47c34be155d083956fc0b90850cfa5225",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#mulberry",
+      "name": "mulberry",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L190-L199",
+      "signature": "function mulberry(seed: number)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "6195d4f605ddc64f8d58e8ca49499fe2fd0d7bcb241bb2863c548f202569351a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#num",
+      "name": "num",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L164-L164",
+      "signature": "num = (v: unknown, d: number)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "4b538ff8cd40cf3058adc0526abcbb751f6e6d9af222ba498569423789e7ad5b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#PlacementOptions",
+      "name": "PlacementOptions",
+      "kind": "interface",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L86-L91",
+      "signature": "interface PlacementOptions",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "d9f6429fe8c02949dc56cac14e073740fa288c0151d214ccfde636050513e17e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#Prog",
+      "name": "Prog",
+      "kind": "interface",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L883-L886",
+      "signature": "interface Prog",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "10da17bcdc046abbb207d9b687c0a8dc4b233f3c7fb8af1d27ff3b48ea5ec647",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#rgbOf",
+      "name": "rgbOf",
+      "kind": "function",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L168-L188",
+      "signature": "function rgbOf(c: string | undefined, fb: [number, number, number] = [1, 1, 1]): [number, number, number]",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "272fdc817501fc36974b91d0e8f3144fa96382731f1f8ccd3ddf25bcd9c251ab",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/originkit/ui/glyph-meadow.tsx#Target",
+      "name": "Target",
+      "kind": "interface",
+      "path": "src/components/originkit/ui/glyph-meadow.tsx",
+      "span": "L877-L882",
+      "signature": "interface Target",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "3979bac4694f72850325852e47e0cea4f313f2faf6da696a62e0fcf92c6a7397",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/Photo.tsx",
+      "name": "Photo.tsx",
+      "kind": "file",
+      "path": "src/components/Photo.tsx",
+      "span": "L1-L18",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "3ce7fd36080e2e84bb7936ccbaf5f75907db4a6484295b1439367b208a48cf3e",
+      "chars": 950,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/Photo.tsx#Photo",
+      "name": "Photo",
+      "kind": "function",
+      "path": "src/components/Photo.tsx",
+      "span": "L5-L17",
+      "signature": "function Photo({ name, alt, className = '', imgClass = '', eager = false }: { name: string; alt: string; className?: string; imgClass?: string; eager?: boolean })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "e9b2f7bcc220193df2c77c259e4950f55a43310edd0309b1b839db5d7be8b388",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/RangeFlight.tsx",
+      "name": "RangeFlight.tsx",
+      "kind": "file",
+      "path": "src/components/RangeFlight.tsx",
+      "span": "L1-L109",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "1da66c2017bcf7043c7f8e8a93f6b6162438996ad6b10706d8cdaf21ac126486",
+      "chars": 6337,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/RangeFlight.tsx#mix",
+      "name": "mix",
+      "kind": "function",
+      "path": "src/components/RangeFlight.tsx",
+      "span": "L13-L17",
+      "signature": "mix = (a: string, b: string, t: number)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "3f3109f2291a85f714ddc10b0fe742812f3c314f2dd69f25a7a50f7c64e0064e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/RangeFlight.tsx#mix.p",
+      "name": "p",
+      "kind": "function",
+      "path": "src/components/RangeFlight.tsx",
+      "span": "L14-L14",
+      "signature": "p = (h: string)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "4cf781fab6ab4851efb15b2c93f10ff6b0f450c37b0643fc3cdde6123fd0d317",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/RangeFlight.tsx#RangeFlight",
+      "name": "RangeFlight",
+      "kind": "function",
+      "path": "src/components/RangeFlight.tsx",
+      "span": "L21-L108",
+      "signature": "function RangeFlight()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "10b512540ec2e484e9c9bb08ba03d6948fb52c9d3950f6d7f18c0d71761a6fb9",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/RangeFlight.tsx#RangeFlight.frame",
+      "name": "frame",
+      "kind": "function",
+      "path": "src/components/RangeFlight.tsx",
+      "span": "L32-L58",
+      "signature": "frame = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "63c1e019dedd77a0591222b5b88f14d7f00d6023038a9dcef5c191f43c8e6ff5",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/RangeFlight.tsx#RangeFlight.kick",
+      "name": "kick",
+      "kind": "function",
+      "path": "src/components/RangeFlight.tsx",
+      "span": "L59-L59",
+      "signature": "kick = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "29d83202581edda29065cfc7387e98402cd2a561519379e982a595c7c2ba057d",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/TiltCard.tsx",
+      "name": "TiltCard.tsx",
+      "kind": "file",
+      "path": "src/components/TiltCard.tsx",
+      "span": "L1-L27",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "f33c459c0871091d9cd66131217c446c23b44979428b6799e8cfea792a46c55d",
+      "chars": 1403,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/TiltCard.tsx#TiltCard",
+      "name": "TiltCard",
+      "kind": "function",
+      "path": "src/components/TiltCard.tsx",
+      "span": "L5-L26",
+      "signature": "function TiltCard({ children, className = '' }: { children: ReactNode; className?: string })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "e371f68ae4f40f0bad3328fe9433763b9970a0c4c38de61875dde41b1c64da3b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/TiltCard.tsx#TiltCard.leave",
+      "name": "leave",
+      "kind": "function",
+      "path": "src/components/TiltCard.tsx",
+      "span": "L15-L15",
+      "signature": "leave = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "250db80f3cb1666eca71f7d1ec1f328636dc4eae0c68ec8a5de88a4681a59b26",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/TiltCard.tsx#TiltCard.move",
+      "name": "move",
+      "kind": "function",
+      "path": "src/components/TiltCard.tsx",
+      "span": "L7-L14",
+      "signature": "move = (e: React.PointerEvent)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "517fb836bc541eb0471b841b4afebc9e30980d7567ac37265c70c26792154767",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/main.tsx",
+      "name": "main.tsx",
+      "kind": "file",
+      "path": "src/main.tsx",
+      "span": "L1-L11",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "6e9e5807fcbd48b75a96db5cbef36c996262196be42e6d4760dc86babbe61ad2",
+      "chars": 230,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "vite.config.ts",
+      "name": "vite.config.ts",
+      "kind": "file",
+      "path": "vite.config.ts",
+      "span": "L1-L9",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "e24c077ae2cd77df9e6a26a0eab040a4435c59ab3958e65e48a032056a535ba8",
+      "chars": 220,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "src/App.tsx",
+      "target": "src/App.tsx#waLink",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx",
+      "target": "src/App.tsx#App",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx",
+      "target": "src/App.tsx#Hero",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx",
+      "target": "src/App.tsx#Hills",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx",
+      "target": "src/App.tsx#nextDays",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx",
+      "target": "src/App.tsx#Order",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx",
+      "target": "src/App.tsx#Visit",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx",
+      "target": "src/App.tsx#waLink",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx",
+      "target": "src/components/ChickenLayer.tsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx",
+      "target": "src/components/Photo.tsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx",
+      "target": "src/components/RangeFlight.tsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx",
+      "target": "src/components/TiltCard.tsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#App",
+      "target": "src/App.tsx#Hero",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#App",
+      "target": "src/App.tsx#Hills",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#App",
+      "target": "src/App.tsx#Order",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#App",
+      "target": "src/App.tsx#Visit",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#App",
+      "target": "src/App.tsx#waLink",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#App",
+      "target": "src/components/Photo.tsx#Photo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/App.tsx#App",
+      "target": "src/components/RangeFlight.tsx#RangeFlight",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/App.tsx#App",
+      "target": "src/components/TiltCard.tsx#TiltCard",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/App.tsx#Hero",
+      "target": "src/App.tsx#waLink",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#Hero",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/App.tsx#Hero",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/App.tsx#Hills",
+      "target": "src/App.tsx#Hills.on",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#Hills",
+      "target": "src/components/Photo.tsx#Photo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/App.tsx#Hills",
+      "target": "src/App.tsx#Hills.on",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#Order",
+      "target": "src/App.tsx#Order.seg",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#Order",
+      "target": "src/components/Photo.tsx#Photo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/App.tsx#Order",
+      "target": "src/App.tsx#Order.seg",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#Order",
+      "target": "src/App.tsx#Order.send",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#Order.send",
+      "target": "src/App.tsx#waLink",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#Visit",
+      "target": "src/components/Photo.tsx#Photo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/App.tsx#Visit",
+      "target": "src/App.tsx#Visit.send",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.tsx#Visit.send",
+      "target": "src/App.tsx#waLink",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx",
+      "target": "src/components/ChickenLayer.tsx#Egg",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx",
+      "target": "src/components/ChickenLayer.tsx#Hen",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx",
+      "target": "src/components/ChickenLayer.tsx#rand",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx",
+      "target": "src/components/ChickenLayer.tsx#State",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.resize",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.depth",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.draw",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.eggAt",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.groundY",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.henAt",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.henShape",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.layEgg",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.local",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.loop",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.next",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.onClick",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.onMove",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.pickTarget",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.resize",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.size",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.spawn",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.update",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.draw",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.henShape",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.draw",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.size",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.eggAt",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.size",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.henAt",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.size",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.henShape",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.size",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.layEgg",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.size",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.loop",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.draw",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.loop",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.update",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.next",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.pickTarget",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.next",
+      "target": "src/components/ChickenLayer.tsx#rand",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.onClick",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.draw",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.onClick",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.eggAt",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.onClick",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.henAt",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.onClick",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.layEgg",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.onClick",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.local",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.onMove",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.eggAt",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.onMove",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.henAt",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.onMove",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.local",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.pickTarget",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.groundY",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.pickTarget",
+      "target": "src/components/ChickenLayer.tsx#rand",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.resize",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.draw",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.resize",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.spawn",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.size",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.depth",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.spawn",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.groundY",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.spawn",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.pickTarget",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.spawn",
+      "target": "src/components/ChickenLayer.tsx#rand",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.update",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.layEgg",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.update",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.next",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.update",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.pickTarget",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ChickenLayer.tsx#ChickenLayer.update",
+      "target": "src/components/ChickenLayer.tsx#ChickenLayer.size",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#AdvancedOptions",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#clamp",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#ColorsOptions",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#EntranceOptions",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#FieldOptions",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadowProps",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#InteractionOptions",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#LookOptions",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#mulberry",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#num",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#PlacementOptions",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#Prog",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#rgbOf",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#Target",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.dot",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.line",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.ring",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.X",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.Y",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.dot",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.line",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.ring",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.X",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.Y",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.dot",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.X",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.dot",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.Y",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.line",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.X",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.line",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.Y",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.ring",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.X",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.ring",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas.Y",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#clamp",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.dropTarget",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.initGL",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.wake",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#num",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.adapt",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.blurPass",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.buffers",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.camera",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.draw",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.dropTarget",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.entT",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.frame",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.initGL",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.layout",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.median",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onDown",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onLeave",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onLost",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onMove",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onMq",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onRestored",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onScroll",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onUp",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onVis",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.pointerOnGround",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.program",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.setCommon",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.shader",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.step",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.tapAt",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.target",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.tex",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.wake",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.adapt",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.median",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.buffers",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#clamp",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.buffers",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#drawAtlas",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.buffers",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.buffers",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.buffers",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.dropTarget",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.buffers",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.target",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.buffers",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.tex",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.buffers",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#num",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.camera",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#clamp",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.camera",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#num",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.draw",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#clamp",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.draw",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.blurPass",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.draw",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.buffers",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.draw",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.camera",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.draw",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.entT",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.draw",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.layout",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.draw",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.setCommon",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.draw",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#num",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.draw",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#rgbOf",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.entT",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#num",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.frame",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#clamp",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.frame",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.adapt",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.frame",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.draw",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.frame",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.median",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.frame",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.step",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.initGL",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.initGL.mkInst",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.initGL",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.program",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.initGL",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.initGL.mkInst",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.layout",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#clamp",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.layout",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#mulberry",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.layout",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#num",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onDown",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.wake",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onLeave",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.wake",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onMove",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.wake",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onMq",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.wake",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onRestored",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.initGL",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onRestored",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.wake",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onUp",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.tapAt",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onUp",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.wake",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.onVis",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.wake",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.pointerOnGround",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#clamp",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.pointerOnGround",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#num",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.program",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.shader",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.setCommon",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#clamp",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.setCommon",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#num",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.step",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#clamp",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.step",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.entT",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.step",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.pointerOnGround",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.step",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#num",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.tapAt",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.pointerOnGround",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.tapAt",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.wake",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.tapAt",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#mulberry",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.tapAt",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#num",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.target",
+      "target": "src/components/originkit/ui/glyph-meadow.tsx#GlyphMeadow.tex",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/Photo.tsx",
+      "target": "src/components/Photo.tsx#Photo",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/Photo.tsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/RangeFlight.tsx",
+      "target": "src/components/RangeFlight.tsx#mix",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/RangeFlight.tsx",
+      "target": "src/components/RangeFlight.tsx#RangeFlight",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/RangeFlight.tsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/RangeFlight.tsx",
+      "target": "src/components/Photo.tsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/RangeFlight.tsx#mix",
+      "target": "src/components/RangeFlight.tsx#mix.p",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/RangeFlight.tsx#mix",
+      "target": "src/components/RangeFlight.tsx#mix.p",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/RangeFlight.tsx#RangeFlight",
+      "target": "src/components/Photo.tsx#Photo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/components/RangeFlight.tsx#RangeFlight",
+      "target": "src/components/RangeFlight.tsx#RangeFlight.frame",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/RangeFlight.tsx#RangeFlight",
+      "target": "src/components/RangeFlight.tsx#RangeFlight.frame",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/RangeFlight.tsx#RangeFlight",
+      "target": "src/components/RangeFlight.tsx#RangeFlight.kick",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/RangeFlight.tsx#RangeFlight.frame",
+      "target": "src/components/RangeFlight.tsx#mix",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/TiltCard.tsx",
+      "target": "src/components/TiltCard.tsx#TiltCard",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/TiltCard.tsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/TiltCard.tsx#TiltCard",
+      "target": "src/components/TiltCard.tsx#TiltCard.leave",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/TiltCard.tsx#TiltCard",
+      "target": "src/components/TiltCard.tsx#TiltCard.move",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/main.tsx",
+      "target": "src/App.tsx#App",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/main.tsx",
+      "target": "./index.css",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/main.tsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/main.tsx",
+      "target": "react-dom/client",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/main.tsx",
+      "target": "src/App.tsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "vite.config.ts",
+      "target": "@tailwindcss/vite",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "vite.config.ts",
+      "target": "@vitejs/plugin-react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "vite.config.ts",
+      "target": "vite",
+      "relation": "imports",
+      "confidence": "extracted"
+    }
+  ]
+}
