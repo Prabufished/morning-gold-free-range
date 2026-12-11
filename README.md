@@ -3,7 +3,7 @@
 Website for a free-range egg farm at 46 Ryall Road, Paeroa, New Zealand.
 Vite + React + TypeScript + Tailwind CSS v4.
 
-Live: https://morning-gold-free-range.vercel.app
+Live: https://morninggold.vercel.app
 
 ## Run and build
 
