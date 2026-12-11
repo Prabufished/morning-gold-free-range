@@ -6,7 +6,7 @@ import Photo from './components/Photo'
 import TiltCard from './components/TiltCard'
 import { useEffect } from 'react'
 
-const FARM = 'Morning Gold Free Range'
+const FARM = 'Tui Valley Free-range Egg Farm'
 const WA_NUMBER = '64274495717'
 const PHONE = '+64 27 449 5717'
 const ADDRESS = '46 Ryall Road, Paeroa'
@@ -321,7 +321,7 @@ export default function App() {
         @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}`}</style>
 
       <header className="fixed inset-x-0 top-0 z-40 flex items-center justify-between bg-black/45 px-5 py-3 backdrop-blur-md sm:px-8">
-        <a href="#top" className="flex items-center gap-2 font-serif text-lg text-cream drop-shadow"><span className="font-mono text-yolk">0</span>{FARM}</a>
+        <a href="#top" className="flex items-center gap-2 font-serif text-lg text-cream drop-shadow"><span className="font-mono text-yolk">0</span><span className="sm:hidden">Tui Valley</span><span className="hidden sm:inline">{FARM}</span></a>
         <nav className="flex items-center gap-1 text-sm text-cream/80">
           {[['#range', 'The range'], ['#shop', 'Shop'], ['#visit', 'Visit'], ['#faq', 'FAQ']].map(([h, t]) => (
             <a key={h} href={h} className="hidden rounded-full px-3 py-2 hover:bg-white/10 md:block">{t}</a>

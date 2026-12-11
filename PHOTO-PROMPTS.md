@@ -1,4 +1,4 @@
-# Morning Gold Free Range: photo prompts
+# Tui Valley Free-range Egg Farm: photo prompts
 
 12 photos. Generate each one, save it with the **file name** shown, zip them all and send the zip.
 Any format is fine (JPG, PNG, WEBP). I convert and resize them.

@@ -1,9 +1,9 @@
-# Morning Gold Free Range
+# Tui Valley Free-range Egg Farm
 
 Website for a free-range egg farm at 46 Ryall Road, Paeroa, New Zealand.
 Vite + React + TypeScript + Tailwind CSS v4.
 
-Live: https://morninggold.vercel.app
+Live: https://tuivalley.vercel.app
 
 ## Run and build
 

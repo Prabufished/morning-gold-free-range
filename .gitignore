@@ -27,5 +27,5 @@ dist-ssr
 
 .vercel
 .env*
-graft/
+/graft/
 .ignore
