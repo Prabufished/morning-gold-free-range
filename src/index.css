@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-sans: 'Instrument Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --color-night: #07090a;
+  --color-paper: #f6efe1;
+  --color-cream: #fbf7ee;
+  --color-yolk: #f2a93b;
+  --color-gold: #e8c47a;
+  --color-pasture: #1f3b2b;
+  --color-wa: #1f9d55;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-night); font-family: var(--font-sans); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
