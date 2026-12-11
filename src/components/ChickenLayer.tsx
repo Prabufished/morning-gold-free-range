@@ -1,13 +1,12 @@
 import { useEffect, useRef } from 'react'
 
 /**
- * Hens drawn in the same glowing-glyph style as the meadow under them.
+ * Hens drawn as smooth, shaded birds on a canvas over the meadow.
  *
- * Each frame the hens and eggs are painted as soft shapes into a tiny buffer
- * (one pixel per glyph cell), and every filled cell is then printed as a
- * monospace glyph picked by brightness, in that cell's colour, with a glow.
- * The layer never takes pointer events itself, so the meadow's own hover and
- * tap still work; clicks are hit-tested from the parent element instead.
+ * Shapes are drawn in "units" (UNIT px, scaled by depth) so hens nearer the
+ * camera are bigger. The layer never takes pointer events itself, so the
+ * meadow's own hover and tap still work; clicks are hit-tested from the
+ * parent element instead.
  */
 
 type State = 'pop' | 'walk' | 'peck' | 'idle' | 'lay'
@@ -18,15 +17,20 @@ type Hen = {
 }
 type Egg = { x: number; y: number; born: number; taken: number }
 
-const CELL = 5                       // px per glyph cell
+const CELL = 5                       // px per drawing unit, before depth scaling
 const HORIZON = 0.55, NEAR = 0.96    // ground band, as fractions of the layer height
-const RAMP = '.:-=+*#%@'
 const MAX_EGGS = 16
 const PLUMAGE = [
   ['#c9742e', '#8c4a1d'], ['#e3a65a', '#b8752f'], ['#f1e7d4', '#cdbfa6'],
   ['#9a5424', '#6a3412'], ['#d98b3a', '#a45a20'], ['#2c2a28', '#15130f'],
 ]
 const rand = (a: number, b: number) => a + Math.random() * (b - a)
+// Lighten (k > 0) or darken (k < 0) a #rrggbb colour.
+const shade = (hex: string, k: number) => {
+  const n = parseInt(hex.slice(1), 16)
+  const f = (c: number) => Math.round(k > 0 ? c + (255 - c) * k : c * (1 + k))
+  return `rgb(${f(n >> 16)},${f((n >> 8) & 255)},${f(n & 255)})`
+}
 
 export default function ChickenLayer({ host, onCollect, onLay }: {
   host: React.RefObject<HTMLElement | null>
@@ -40,14 +44,12 @@ export default function ChickenLayer({ host, onCollect, onLay }: {
   useEffect(() => {
     const cv = ref.current!, root = host.current!
     const ctx = cv.getContext('2d')!
-    const buf = document.createElement('canvas')
-    const g = buf.getContext('2d', { willReadFrequently: true })!
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
-    let W = 0, H = 0, dpr = 1, cols = 0, rows = 0
+    let W = 0, H = 0, dpr = 1
 
     const groundY = (k: number) => H * (HORIZON + (NEAR - HORIZON) * k)
     const depth = (y: number) => Math.min(1, Math.max(0, (y - H * HORIZON) / (H * (NEAR - HORIZON))))
-    const size = (y: number) => 1.3 + depth(y) * 1.7          // hen scale in cells
+    const size = (y: number) => 1.3 + depth(y) * 1.7          // hen scale in units
     const pickTarget = (h: Hen) => {
       h.tx = rand(W * 0.04, W * 0.96)
       h.ty = groundY(Math.pow(Math.random(), 0.8))
@@ -73,8 +75,6 @@ export default function ChickenLayer({ host, onCollect, onLay }: {
       const oldW = W, oldH = H
       W = r.width; H = r.height; dpr = Math.min(devicePixelRatio || 1, 2)
       cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr)
-      cols = Math.ceil(W / CELL); rows = Math.ceil(H / CELL)
-      buf.width = cols; buf.height = rows
       if (!hens.length) spawn()
       else if (oldW && oldH) {
         const fx = W / oldW, fy = H / oldH
@@ -120,101 +120,146 @@ export default function ChickenLayer({ host, onCollect, onLay }: {
     }
 
     /* ── drawing ── */
-    const henShape = (h: Hen, now: number) => {
+    const henShape = (h: Hen) => {
       const s = size(h.y)
       let pop = 1
-      if (h.state === 'pop') { const k = Math.max(0, h.t / h.dur); pop = k <= 0 ? 0 : 1 + Math.sin(k * Math.PI) * 0.25 * (1 - k) ; if (k <= 0) return }
+      if (h.state === 'pop') { const k = h.t / h.dur; if (k <= 0) return; pop = 1 + Math.sin(k * Math.PI) * 0.25 * (1 - k) }
       const sit = h.state === 'lay' ? Math.min(1, h.t / 0.35) * (h.t > h.dur - 0.25 ? (h.dur - h.t) / 0.25 : 1) : 0
       const peck = h.state === 'peck' ? Math.max(0, Math.sin(h.t * 7)) : 0
-      const bob = h.state === 'walk' ? Math.abs(Math.sin(h.step)) * 0.35 : 0
-      g.save()
-      g.translate(h.x / CELL, h.y / CELL)
-      g.scale(h.dir * s * pop, s * pop)
-      // legs
+      const bob = h.state === 'walk' ? Math.abs(Math.sin(h.step)) * 0.3 : 0
+      const u = s * CELL * pop
+      const c = ctx
+      c.save()
+      c.translate(h.x, h.y)
+      // soft ground shadow (not mirrored, not bobbing)
+      c.fillStyle = 'rgba(20,28,8,.32)'
+      c.beginPath(); c.ellipse(0, 0, 3.6 * u, 0.7 * u, 0, 0, Math.PI * 2); c.fill()
+      c.scale(h.dir * u, u)
+      const by = -3.7 + sit * 1.6 - bob
+      const dark = shade(h.wing, -0.25), light = shade(h.body, 0.3)
+
+      // legs + toes
       if (sit < 0.9) {
-        g.strokeStyle = '#f0b341'; g.lineWidth = 0.55
+        c.strokeStyle = '#d9962f'; c.lineWidth = 0.36; c.lineCap = 'round'
         const sw = h.state === 'walk' ? Math.sin(h.step) * 0.7 : 0
-        g.beginPath(); g.moveTo(-0.5, -2 + sit * 2); g.lineTo(-0.5 + sw, 0); g.moveTo(0.7, -2 + sit * 2); g.lineTo(0.7 - sw, 0); g.stroke()
+        for (const [lx, sg] of [[-0.5, 1], [0.7, -1]]) {
+          const fx = lx + sw * sg, top = -1.9 + sit * 1.9
+          c.beginPath(); c.moveTo(lx, by + 1.6); c.lineTo(lx, top); c.lineTo(fx, 0)
+          c.moveTo(fx, 0); c.lineTo(fx + 0.8, 0.05); c.moveTo(fx, 0); c.lineTo(fx + 0.55, 0.35); c.moveTo(fx, 0); c.lineTo(fx - 0.45, 0.1)
+          c.stroke()
+        }
       }
-      const by = -3.6 + sit * 1.5 - bob
-      // tail
-      g.fillStyle = h.wing
-      g.beginPath(); g.moveTo(-2.4, by - 0.4); g.lineTo(-4.3, by - 3.3); g.lineTo(-3.4, by + 0.9); g.closePath(); g.fill()
-      // body
-      g.fillStyle = h.body
-      g.beginPath(); g.ellipse(0, by, 3.1, 2.3, 0, 0, Math.PI * 2); g.fill()
-      // wing
-      g.fillStyle = h.wing
-      g.beginPath(); g.ellipse(-0.4, by - 0.1, 1.9, 1.15, -0.15, 0, Math.PI * 2); g.fill()
-      // neck + head (head drops to the ground when pecking)
-      const hx = 2.5 + peck * 1.3, hy = by - 2.5 + peck * 3.4
-      g.fillStyle = h.body
-      g.beginPath(); g.moveTo(1.4, by - 1.4); g.lineTo(hx - 0.6, hy); g.lineTo(hx + 0.7, hy + 0.4); g.lineTo(2.6, by + 0.2); g.closePath(); g.fill()
-      g.beginPath(); g.arc(hx, hy, 1.25, 0, Math.PI * 2); g.fill()
-      // comb, wattle, beak
-      g.fillStyle = '#e0412c'
-      g.beginPath(); g.arc(hx - 0.3, hy - 1.2, 0.55, 0, Math.PI * 2); g.arc(hx + 0.4, hy - 1.15, 0.5, 0, Math.PI * 2); g.fill()
-      g.beginPath(); g.arc(hx + 0.9, hy + 1, 0.4, 0, Math.PI * 2); g.fill()
-      g.fillStyle = '#f6b23c'
-      g.beginPath(); g.moveTo(hx + 1, hy - 0.35); g.lineTo(hx + 2.2, hy + 0.15); g.lineTo(hx + 1, hy + 0.5); g.closePath(); g.fill()
-      g.restore()
-      void now
+
+      // tail: three layered sickle feathers
+      for (const [ex, ey, w] of [[-4.6, -3.9, 0.9], [-4.9, -3.0, 1.0], [-4.4, -1.9, 0.9]]) {
+        const gr = c.createLinearGradient(-2.4, by, -2.4 + ex * 0.5, by + ey)
+        gr.addColorStop(0, h.wing); gr.addColorStop(1, dark)
+        c.fillStyle = gr
+        c.beginPath(); c.moveTo(-2.2, by - 0.9)
+        c.quadraticCurveTo(-2.6 + ex * 0.35, by + ey - w, -1.8 + ex * 0.55, by + ey)
+        c.quadraticCurveTo(-2.4 + ex * 0.3, by + ey * 0.4, -2.2, by + 0.8)
+        c.closePath(); c.fill()
+      }
+
+      // body: plump teardrop, lit from the upper front
+      const bg = c.createRadialGradient(0.9, by - 1.3, 0.2, 0, by, 3.8)
+      bg.addColorStop(0, light); bg.addColorStop(0.55, h.body); bg.addColorStop(1, shade(h.body, -0.35))
+      c.fillStyle = bg
+      c.beginPath()
+      c.moveTo(1.7, by - 2.0)
+      c.bezierCurveTo(3.4, by - 1.2, 3.3, by + 1.9, 1.0, by + 2.2)
+      c.bezierCurveTo(-1.2, by + 2.5, -3.0, by + 1.6, -3.0, by + 0.1)
+      c.bezierCurveTo(-3.0, by - 1.6, -1.2, by - 2.4, 0.2, by - 2.3)
+      c.closePath(); c.fill()
+
+      // wing with feather scallops
+      const wg = c.createLinearGradient(0, by - 1.3, 0, by + 1.3)
+      wg.addColorStop(0, h.wing); wg.addColorStop(1, dark)
+      c.fillStyle = wg
+      c.beginPath()
+      c.moveTo(1.3, by - 0.9)
+      c.bezierCurveTo(0.6, by - 1.7, -2.0, by - 1.3, -2.8, by + 0.4)
+      c.bezierCurveTo(-1.6, by + 1.4, 0.6, by + 1.2, 1.3, by - 0.9)
+      c.fill()
+      c.strokeStyle = shade(h.wing, -0.4); c.lineWidth = 0.12
+      for (let i = 0; i < 3; i++) { c.beginPath(); c.arc(-0.6 - i * 0.75, by + 0.35 + i * 0.12, 0.55, 0.2, Math.PI - 0.2); c.stroke() }
+
+      // neck (follows the head down when pecking) + head
+      const hx = 2.5 + peck * 1.3, hy = by - 2.6 + peck * 3.4
+      c.fillStyle = h.body
+      c.beginPath()
+      c.moveTo(0.7, by - 2.1)
+      c.quadraticCurveTo(hx - 1.0, hy - 0.2, hx - 0.4, hy - 0.9)
+      c.lineTo(hx + 0.8, hy + 0.3)
+      c.quadraticCurveTo(hx + 0.2, by - 0.6, 2.9, by - 0.4)
+      c.closePath(); c.fill()
+      const hg = c.createRadialGradient(hx + 0.3, hy - 0.4, 0.1, hx, hy, 1.3)
+      hg.addColorStop(0, light); hg.addColorStop(1, h.body)
+      c.fillStyle = hg
+      c.beginPath(); c.arc(hx, hy, 1.15, 0, Math.PI * 2); c.fill()
+
+      // comb (three lobes), wattle, beak, eye
+      c.fillStyle = '#d8331f'
+      c.beginPath()
+      c.moveTo(hx - 0.9, hy - 0.7)
+      c.arc(hx - 0.55, hy - 1.15, 0.42, Math.PI * 0.9, Math.PI * 1.9)
+      c.arc(hx + 0.1, hy - 1.35, 0.48, Math.PI * 1.0, Math.PI * 2.0)
+      c.arc(hx + 0.75, hy - 1.05, 0.38, Math.PI * 1.1, Math.PI * 2.2)
+      c.lineTo(hx + 0.8, hy - 0.6); c.closePath(); c.fill()
+      c.beginPath(); c.ellipse(hx + 0.85, hy + 0.95, 0.32, 0.5, -0.2, 0, Math.PI * 2); c.fill()
+      c.fillStyle = '#f2b13a'
+      c.beginPath(); c.moveTo(hx + 0.95, hy - 0.35); c.quadraticCurveTo(hx + 1.9, hy - 0.1, hx + 2.05, hy + 0.2); c.lineTo(hx + 0.95, hy + 0.35); c.closePath(); c.fill()
+      c.fillStyle = '#c98422'
+      c.beginPath(); c.moveTo(hx + 0.95, hy + 0.08); c.lineTo(hx + 2.0, hy + 0.2); c.lineTo(hx + 0.95, hy + 0.35); c.closePath(); c.fill()
+      c.fillStyle = '#f4d27a'; c.beginPath(); c.arc(hx + 0.35, hy - 0.2, 0.3, 0, Math.PI * 2); c.fill()
+      c.fillStyle = '#120d08'; c.beginPath(); c.arc(hx + 0.4, hy - 0.2, 0.19, 0, Math.PI * 2); c.fill()
+      c.fillStyle = '#fff'; c.beginPath(); c.arc(hx + 0.46, hy - 0.27, 0.07, 0, Math.PI * 2); c.fill()
+      c.restore()
+    }
+
+    const eggShape = (e: Egg, now: number) => {
+      const s = size(e.y), age = now - e.born
+      const up = e.taken ? (now - e.taken) / 0.9 : 0
+      const k = s * CELL * Math.min(1, age / 0.35) * (1 + up * 0.6)
+      if (k < 0.5) return
+      const c = ctx
+      c.save()
+      c.globalAlpha = 1 - up
+      c.translate(e.x, e.y - up * 60)
+      c.fillStyle = 'rgba(20,28,8,.3)'
+      c.beginPath(); c.ellipse(0, 0, 0.9 * k, 0.25 * k, 0, 0, Math.PI * 2); c.fill()
+      // fresh eggs glow softly so they're easy to spot in the grass
+      c.shadowColor = 'rgba(255,225,150,.9)'
+      c.shadowBlur = Math.max(0, 6 - age) * 3 * (0.5 + 0.5 * Math.sin(now * 4)) + 6
+      const gr = c.createRadialGradient(-0.25 * k, -1.3 * k, 0.1 * k, 0, -0.9 * k, 1.1 * k)
+      gr.addColorStop(0, '#fffaf0'); gr.addColorStop(0.6, '#f3dfbf'); gr.addColorStop(1, '#c9a578')
+      c.fillStyle = gr
+      c.beginPath()
+      c.moveTo(0, -1.9 * k)
+      c.bezierCurveTo(0.75 * k, -1.9 * k, 0.95 * k, -0.6 * k, 0.85 * k, -0.35 * k)
+      c.bezierCurveTo(0.7 * k, 0.05 * k, -0.7 * k, 0.05 * k, -0.85 * k, -0.35 * k)
+      c.bezierCurveTo(-0.95 * k, -0.6 * k, -0.75 * k, -1.9 * k, 0, -1.9 * k)
+      c.fill()
+      c.restore()
     }
 
     const draw = (now: number) => {
-      g.clearRect(0, 0, cols, rows)
-      const sorted = [...hens].sort((a, b) => a.y - b.y)
-      for (const h of sorted) henShape(h, now)
-      const img = g.getImageData(0, 0, cols, rows).data
-
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
       ctx.clearRect(0, 0, W, H)
-      ctx.font = `700 ${CELL + 2}px ui-monospace, Menlo, Consolas, monospace`
-      ctx.textBaseline = 'top'
-      for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
-        const i = (r * cols + c) * 4, a = img[i + 3]
-        if (a < 50) continue
-        const R = img[i], G = img[i + 1], B = img[i + 2]
-        const lum = (0.3 * R + 0.59 * G + 0.11 * B) / 255
-        const ch = RAMP[Math.min(RAMP.length - 1, Math.floor((0.25 + lum * 0.75) * (a / 255) * RAMP.length))]
-        ctx.fillStyle = `rgb(${Math.min(255, R + 30)},${Math.min(255, G + 22)},${Math.min(255, B + 12)})`
-        ctx.fillText(ch, c * CELL, r * CELL)
-      }
-
-      // eggs: a glowing glyph, fresh ones pulse
-      for (const e of eggs) {
-        const s = size(e.y), age = now - e.born
-        const up = e.taken ? (now - e.taken) / 0.9 : 0
-        const grow = Math.min(1, age / 0.35)
-        const fs = CELL * 2.3 * s * grow * (1 + up * 0.6)
-        if (fs < 1) continue
-        ctx.globalAlpha = 1 - up
-        ctx.font = `700 ${fs}px ui-monospace, Menlo, Consolas, monospace`
-        ctx.textBaseline = 'bottom'; ctx.textAlign = 'center'
-        ctx.shadowColor = '#ffd98a'; ctx.shadowBlur = 10 + Math.max(0, 6 - age) * 3 * (0.5 + 0.5 * Math.sin(now * 4))
-        ctx.fillStyle = '#fff3d6'
-        ctx.fillText('0', e.x, e.y - up * 60)
-        ctx.shadowBlur = 0; ctx.globalAlpha = 1; ctx.textAlign = 'left'
-      }
+      // back to front, so nearer hens and eggs overlap farther ones
+      const all: (Hen | Egg)[] = [...hens, ...eggs].sort((a, b) => a.y - b.y)
+      for (const o of all) 'state' in o ? henShape(o) : eggShape(o, now)
       // "bok!" when tapped
       for (const h of hens) if (h.bok > 0) {
         const s = size(h.y)
         ctx.globalAlpha = Math.min(1, h.bok * 2)
-        ctx.font = `600 ${Math.round(11 + s * 5)}px ui-monospace, Menlo, Consolas, monospace`
+        ctx.font = `600 ${Math.round(11 + s * 5)}px 'Instrument Sans', system-ui, sans-serif`
         ctx.textAlign = 'center'; ctx.textBaseline = 'bottom'
-        ctx.fillStyle = '#ffe7a8'
+        ctx.shadowColor = 'rgba(0,0,0,.6)'; ctx.shadowBlur = 6
+        ctx.fillStyle = '#fff3d0'
         ctx.fillText('bok!', h.x + h.dir * s * CELL * 2, h.y - s * CELL * 8 - (1 - h.bok) * 14)
-        ctx.globalAlpha = 1; ctx.textAlign = 'left'
+        ctx.shadowBlur = 0; ctx.globalAlpha = 1; ctx.textAlign = 'left'
       }
-
-      // glow: a blurred copy of everything added on top
-      ctx.save()
-      ctx.setTransform(1, 0, 0, 1, 0, 0)
-      ctx.globalCompositeOperation = 'lighter'
-      ctx.globalAlpha = 0.45
-      ctx.filter = `blur(${5 * dpr}px)`
-      ctx.drawImage(cv, 0, 0)
-      ctx.restore()
     }
 
     /* ── input, hit-tested from the host so the meadow keeps its own events ── */
